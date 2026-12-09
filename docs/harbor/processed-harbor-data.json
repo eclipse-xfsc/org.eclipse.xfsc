@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-08T00:22:09.757Z",
+  "date": "2026-12-09T00:22:22.284Z",
   "projects": [
     {
       "name": "common-services/aas",
-      "pull_count": 2446,
+      "pull_count": 2450,
       "creation_time": "2025-01-29T17:39:53.386Z",
-      "update_time": "2026-12-08T00:17:31.467Z"
+      "update_time": "2026-12-09T00:17:33.252Z"
     },
     {
       "name": "common-services/email-service",
-      "pull_count": 3886,
+      "pull_count": 3894,
       "creation_time": "2025-01-13T19:42:41.773Z",
-      "update_time": "2026-12-08T00:18:11.541Z"
+      "update_time": "2026-12-09T00:18:13.296Z"
     },
     {
       "name": "common-services/sd-jwt-service",
-      "pull_count": 13657,
+      "pull_count": 13771,
       "creation_time": "2025-01-11T11:24:11.289Z",
-      "update_time": "2026-12-08T00:17:41.483Z"
+      "update_time": "2026-12-09T00:17:43.263Z"
     },
     {
       "name": "common-services/event-log-service",
-      "pull_count": 5430,
+      "pull_count": 5438,
       "creation_time": "2024-03-06T14:57:09.984Z",
-      "update_time": "2026-12-08T00:18:11.543Z"
+      "update_time": "2026-12-09T00:18:13.299Z"
     },
     {
       "name": "common-services/didcomm-connector",
-      "pull_count": 5433,
+      "pull_count": 5441,
       "creation_time": "2024-02-08T10:32:09.157Z",
-      "update_time": "2026-12-08T00:18:11.546Z"
+      "update_time": "2026-12-09T00:18:13.303Z"
     },
     {
       "name": "common-services/configuration-service",
-      "pull_count": 19560,
+      "pull_count": 19591,
       "creation_time": "2023-12-21T08:33:38.341Z",
-      "update_time": "2026-12-08T00:18:21.553Z"
+      "update_time": "2026-12-09T00:18:13.304Z"
     },
     {
       "name": "catalogue/fc-service",
@@ -45,51 +45,51 @@
     },
     {
       "name": "catalogue/fc-demo-portal",
-      "pull_count": 23195,
+      "pull_count": 23211,
       "creation_time": "2023-12-11T22:05:26.399Z",
-      "update_time": "2026-12-08T00:16:21.223Z"
+      "update_time": "2026-12-09T00:16:23.165Z"
     },
     {
       "name": "catalogue/fc-service-server",
-      "pull_count": 20913,
+      "pull_count": 20923,
       "creation_time": "2023-12-11T22:05:18.611Z",
-      "update_time": "2026-12-08T00:16:21.217Z"
+      "update_time": "2026-12-09T00:16:23.168Z"
     },
     {
       "name": "data-transaction/del",
-      "pull_count": 2436,
+      "pull_count": 2440,
       "creation_time": "2025-01-20T16:17:42.997Z",
-      "update_time": "2026-12-08T00:17:31.468Z"
+      "update_time": "2026-12-09T00:17:33.253Z"
     },
     {
       "name": "data-transaction/dct",
-      "pull_count": 2468,
+      "pull_count": 2472,
       "creation_time": "2025-01-13T20:23:31.297Z",
-      "update_time": "2026-12-08T00:18:11.551Z"
+      "update_time": "2026-12-09T00:18:13.308Z"
     },
     {
       "name": "dev-ops/keycloak-controller",
-      "pull_count": 1304,
+      "pull_count": 1382,
       "creation_time": "2026-11-18T19:50:14.737Z",
-      "update_time": "2026-12-08T00:04:50.556Z"
+      "update_time": "2026-12-09T00:04:42.581Z"
     },
     {
       "name": "dev-ops/secret-init-container",
-      "pull_count": 2328,
+      "pull_count": 2338,
       "creation_time": "2026-07-14T22:06:50.706Z",
-      "update_time": "2026-12-08T00:12:30.858Z"
+      "update_time": "2026-12-09T00:12:22.861Z"
     },
     {
       "name": "dev-ops/kubernetes-operator",
-      "pull_count": 7087,
+      "pull_count": 7142,
       "creation_time": "2026-07-14T05:33:39.839Z",
-      "update_time": "2026-12-08T00:12:40.862Z"
+      "update_time": "2026-12-09T00:12:32.868Z"
     },
     {
       "name": "dev-ops/transmute-universal-resolver-driver",
-      "pull_count": 3230,
+      "pull_count": 3238,
       "creation_time": "2025-08-08T13:16:30.413Z",
-      "update_time": "2026-12-08T00:13:50.932Z"
+      "update_time": "2026-12-09T00:13:52.929Z"
     },
     {
       "name": "dev-ops/test_repo",
@@ -99,9 +99,9 @@
     },
     {
       "name": "dev-ops/test_bb",
-      "pull_count": 1100,
+      "pull_count": 1102,
       "creation_time": "2025-05-02T11:58:45.941Z",
-      "update_time": "2026-12-08T00:14:20.968Z"
+      "update_time": "2026-12-09T00:14:12.961Z"
     },
     {
       "name": "dev-ops/ipfs-cluster",
@@ -117,9 +117,9 @@
     },
     {
       "name": "dev-ops/universal-resolver",
-      "pull_count": 1725,
+      "pull_count": 1730,
       "creation_time": "2024-03-01T11:17:34.262Z",
-      "update_time": "2026-12-07T13:22:17.377Z"
+      "update_time": "2026-12-08T20:47:21.378Z"
     },
     {
       "name": "dev-ops/hashicorp-vault",
@@ -129,309 +129,309 @@
     },
     {
       "name": "not/auto-notary",
-      "pull_count": 96221,
+      "pull_count": 96333,
       "creation_time": "2024-04-09T11:51:56.863Z",
-      "update_time": "2026-12-08T00:22:01.988Z"
+      "update_time": "2026-12-09T00:22:13.674Z"
     },
     {
       "name": "not/oid4vp-task",
-      "pull_count": 102834,
+      "pull_count": 102956,
       "creation_time": "2024-03-18T20:24:36.804Z",
-      "update_time": "2026-12-08T00:21:51.976Z"
+      "update_time": "2026-12-09T00:22:13.688Z"
     },
     {
       "name": "not/ssi-issuance2",
-      "pull_count": 100878,
+      "pull_count": 100998,
       "creation_time": "2024-03-12T16:11:04.697Z",
-      "update_time": "2026-12-08T00:22:01.994Z"
+      "update_time": "2026-12-09T00:22:03.671Z"
     },
     {
       "name": "not/oid4vci",
-      "pull_count": 184284,
+      "pull_count": 184494,
       "creation_time": "2024-03-06T13:32:09.093Z",
-      "update_time": "2026-12-08T00:21:51.979Z"
+      "update_time": "2026-12-09T00:22:13.689Z"
     },
     {
       "name": "not/rabbitmq-dev",
-      "pull_count": 3585,
+      "pull_count": 3589,
       "creation_time": "2024-02-27T09:31:49.835Z",
-      "update_time": "2026-12-08T00:15:41.138Z"
+      "update_time": "2026-12-09T00:15:43.113Z"
     },
     {
       "name": "not/keycloak-jq",
-      "pull_count": 3592,
+      "pull_count": 3596,
       "creation_time": "2024-02-27T09:22:36.845Z",
-      "update_time": "2026-12-08T00:15:51.149Z"
+      "update_time": "2026-12-09T00:15:43.107Z"
     },
     {
       "name": "not/ssi-issuance",
-      "pull_count": 101413,
+      "pull_count": 101529,
       "creation_time": "2024-02-27T08:14:59.977Z",
-      "update_time": "2026-12-08T00:21:51.978Z"
+      "update_time": "2026-12-09T00:22:13.678Z"
     },
     {
       "name": "not/train-enrollment",
-      "pull_count": 185020,
+      "pull_count": 185235,
       "creation_time": "2024-02-26T15:33:40.350Z",
-      "update_time": "2026-12-08T00:22:01.992Z"
+      "update_time": "2026-12-09T00:22:13.681Z"
     },
     {
       "name": "not/scheduler",
-      "pull_count": 192761,
+      "pull_count": 192981,
       "creation_time": "2024-02-22T10:54:28.265Z",
-      "update_time": "2026-12-08T00:22:01.993Z"
+      "update_time": "2026-12-09T00:22:03.672Z"
     },
     {
       "name": "not/revocation",
-      "pull_count": 192769,
+      "pull_count": 192989,
       "creation_time": "2024-02-22T10:54:11.968Z",
-      "update_time": "2026-12-08T00:22:01.983Z"
+      "update_time": "2026-12-09T00:22:03.658Z"
     },
     {
       "name": "ocm/tenant-manager/cache",
-      "pull_count": 10745,
+      "pull_count": 10757,
       "creation_time": "2024-04-12T15:13:57.626Z",
-      "update_time": "2026-12-07T05:45:53.501Z"
+      "update_time": "2026-12-08T00:27:02.505Z"
     },
     {
       "name": "ocm/schema-manager/cache",
-      "pull_count": 10741,
+      "pull_count": 10753,
       "creation_time": "2024-04-12T15:13:56.862Z",
-      "update_time": "2026-12-07T05:46:03.503Z"
+      "update_time": "2026-12-08T00:27:02.510Z"
     },
     {
       "name": "ocm/proof-manager/cache",
-      "pull_count": 10746,
+      "pull_count": 10758,
       "creation_time": "2024-04-12T15:13:55.810Z",
-      "update_time": "2026-12-07T05:46:03.505Z"
+      "update_time": "2026-12-08T00:27:02.508Z"
     },
     {
       "name": "ocm/connection-manager/cache",
-      "pull_count": 10737,
+      "pull_count": 10749,
       "creation_time": "2024-04-12T15:13:55.032Z",
-      "update_time": "2026-12-07T05:46:03.506Z"
+      "update_time": "2026-12-08T00:27:12.515Z"
     },
     {
       "name": "ocm/credential-manager/cache",
-      "pull_count": 8968,
+      "pull_count": 8978,
       "creation_time": "2024-04-12T15:13:54.261Z",
-      "update_time": "2026-12-07T05:46:03.508Z"
+      "update_time": "2026-12-08T00:27:12.517Z"
     },
     {
       "name": "ocm/ssi-abstraction/cache",
-      "pull_count": 8972,
+      "pull_count": 8982,
       "creation_time": "2024-04-12T15:13:53.456Z",
-      "update_time": "2026-12-07T05:46:03.509Z"
+      "update_time": "2026-12-08T00:27:12.522Z"
     },
     {
       "name": "ocm/did-manager/cache",
-      "pull_count": 8965,
+      "pull_count": 8975,
       "creation_time": "2024-04-12T15:13:52.131Z",
-      "update_time": "2026-12-07T05:46:13.513Z"
+      "update_time": "2026-12-08T00:27:12.523Z"
     },
     {
       "name": "ocm/tenant-manager",
-      "pull_count": 4784,
+      "pull_count": 4790,
       "creation_time": "2024-03-12T07:36:54.181Z",
-      "update_time": "2026-12-08T00:17:51.506Z"
+      "update_time": "2026-12-09T00:17:53.283Z"
     },
     {
       "name": "ocm/did-manager",
-      "pull_count": 6004,
+      "pull_count": 6010,
       "creation_time": "2024-02-23T12:04:29.100Z",
-      "update_time": "2026-12-08T00:18:01.517Z"
+      "update_time": "2026-12-09T00:17:53.278Z"
     },
     {
       "name": "ocm/proof-manager",
-      "pull_count": 5194,
+      "pull_count": 5200,
       "creation_time": "2024-02-20T14:36:00.022Z",
-      "update_time": "2026-12-08T00:17:51.501Z"
+      "update_time": "2026-12-09T00:17:53.274Z"
     },
     {
       "name": "ocm-wstack/credential-offering-bootstrap",
-      "pull_count": 1571,
+      "pull_count": 1606,
       "creation_time": "2026-08-19T05:14:45.468Z",
-      "update_time": "2026-12-08T00:09:50.766Z"
+      "update_time": "2026-12-09T00:09:42.763Z"
     },
     {
       "name": "ocm-wstack/ipfs-document-manager",
-      "pull_count": 7711,
+      "pull_count": 7715,
       "creation_time": "2024-05-15T10:55:00.400Z",
-      "update_time": "2026-12-08T00:14:40.991Z"
+      "update_time": "2026-12-09T00:14:32.990Z"
     },
     {
       "name": "ocm-wstack/credential-retrieval-service",
-      "pull_count": 22210,
+      "pull_count": 22363,
       "creation_time": "2024-04-09T07:40:16.129Z",
-      "update_time": "2026-12-08T00:19:01.654Z"
+      "update_time": "2026-12-09T00:19:03.365Z"
     },
     {
       "name": "ocm-wstack/dummycontentsigner",
-      "pull_count": 25441,
+      "pull_count": 25566,
       "creation_time": "2024-04-03T09:58:28.912Z",
-      "update_time": "2026-12-08T00:18:21.558Z"
+      "update_time": "2026-12-09T00:18:23.311Z"
     },
     {
       "name": "ocm-wstack/issuance-service",
-      "pull_count": 35564,
+      "pull_count": 35731,
       "creation_time": "2024-03-27T15:43:25.814Z",
-      "update_time": "2026-12-08T00:19:01.619Z"
+      "update_time": "2026-12-09T00:19:03.367Z"
     },
     {
       "name": "ocm-wstack/credential-verification-service",
-      "pull_count": 47111,
+      "pull_count": 47282,
       "creation_time": "2024-02-27T08:10:54.547Z",
-      "update_time": "2026-12-08T00:21:21.898Z"
+      "update_time": "2026-12-09T00:21:23.589Z"
     },
     {
       "name": "ocm-wstack/storage-service",
-      "pull_count": 34392,
+      "pull_count": 34583,
       "creation_time": "2024-02-13T21:48:15.525Z",
-      "update_time": "2026-12-08T00:20:01.727Z"
+      "update_time": "2026-12-09T00:19:53.439Z"
     },
     {
       "name": "ocm-wstack/pre-authorization-bridge",
-      "pull_count": 58333,
+      "pull_count": 58508,
       "creation_time": "2024-02-01T14:07:13.116Z",
-      "update_time": "2026-12-08T00:19:11.659Z"
+      "update_time": "2026-12-09T00:19:03.368Z"
     },
     {
       "name": "ocm-wstack/status-list-service",
-      "pull_count": 20511,
+      "pull_count": 20592,
       "creation_time": "2024-02-01T14:07:05.467Z",
-      "update_time": "2026-12-08T00:18:31.570Z"
+      "update_time": "2026-12-09T00:18:23.315Z"
     },
     {
       "name": "ocm-wstack/revocation-service",
-      "pull_count": 4127,
+      "pull_count": 4129,
       "creation_time": "2024-01-30T13:24:19.134Z",
-      "update_time": "2026-12-07T00:43:20.681Z"
+      "update_time": "2026-12-08T00:40:43.687Z"
     },
     {
       "name": "pcm/aries-mediator-service",
-      "pull_count": 7851,
+      "pull_count": 7855,
       "creation_time": "2023-11-28T13:07:20.334Z",
-      "update_time": "2026-12-08T00:17:51.499Z"
+      "update_time": "2026-12-09T00:17:53.281Z"
     },
     {
       "name": "pcm-cloud/frontend-template",
-      "pull_count": 2452,
+      "pull_count": 2456,
       "creation_time": "2025-01-14T20:10:51.449Z",
-      "update_time": "2026-12-08T00:17:51.498Z"
+      "update_time": "2026-12-09T00:17:43.266Z"
     },
     {
       "name": "pcm-cloud/presentation",
-      "pull_count": 3713,
+      "pull_count": 3715,
       "creation_time": "2024-06-10T15:21:04.131Z",
-      "update_time": "2026-12-08T00:18:21.556Z"
+      "update_time": "2026-12-09T00:18:23.320Z"
     },
     {
       "name": "pcm-cloud/issuing",
-      "pull_count": 2192,
+      "pull_count": 2194,
       "creation_time": "2024-06-10T15:20:50.574Z",
-      "update_time": "2026-12-08T00:20:41.840Z"
+      "update_time": "2026-12-09T00:20:43.515Z"
     },
     {
       "name": "pcm-cloud/backend-template",
-      "pull_count": 3058,
+      "pull_count": 3062,
       "creation_time": "2024-04-09T10:36:46.272Z",
-      "update_time": "2026-12-08T00:20:01.739Z"
+      "update_time": "2026-12-09T00:19:53.443Z"
     },
     {
       "name": "pcm-cloud/signer",
-      "pull_count": 1834,
+      "pull_count": 1836,
       "creation_time": "2024-03-12T15:41:03.711Z",
-      "update_time": "2026-12-07T00:38:59.993Z"
+      "update_time": "2026-12-08T00:37:13.341Z"
     },
     {
       "name": "pcm-cloud/plugin-frontend-template",
-      "pull_count": 3735,
+      "pull_count": 3737,
       "creation_time": "2024-03-08T16:21:06.494Z",
-      "update_time": "2026-12-08T00:19:51.726Z"
+      "update_time": "2026-12-09T00:19:53.434Z"
     },
     {
       "name": "pcm-cloud/plugin-proxy-template",
-      "pull_count": 2365,
+      "pull_count": 2367,
       "creation_time": "2024-03-06T13:29:08.405Z",
-      "update_time": "2026-12-07T00:40:50.271Z"
+      "update_time": "2026-12-08T00:38:43.533Z"
     },
     {
       "name": "pcm-cloud/plugin-backend-template",
-      "pull_count": 3389,
+      "pull_count": 3391,
       "creation_time": "2024-03-06T13:25:36.355Z",
-      "update_time": "2026-12-07T00:34:09.502Z"
+      "update_time": "2026-12-08T00:32:33.028Z"
     },
     {
       "name": "pcm-cloud/plugin-template",
-      "pull_count": 1832,
+      "pull_count": 1834,
       "creation_time": "2024-03-05T13:20:17.347Z",
-      "update_time": "2026-12-07T00:41:30.341Z"
+      "update_time": "2026-12-08T00:39:13.572Z"
     },
     {
       "name": "pcm-cloud/didcomm-connector",
-      "pull_count": 1857,
+      "pull_count": 1859,
       "creation_time": "2024-02-17T10:44:29.951Z",
-      "update_time": "2026-12-07T00:43:10.675Z"
+      "update_time": "2026-12-08T00:40:33.682Z"
     },
     {
       "name": "self-description/sd-validation-api",
-      "pull_count": 1158,
+      "pull_count": 1160,
       "creation_time": "2025-05-01T22:10:22.121Z",
-      "update_time": "2026-12-08T00:14:20.972Z"
+      "update_time": "2026-12-09T00:14:22.977Z"
     },
     {
       "name": "self-description/sd-creation-wizard-frontend",
-      "pull_count": 1141,
+      "pull_count": 1143,
       "creation_time": "2025-05-01T22:06:11.085Z",
-      "update_time": "2026-12-08T00:14:20.974Z"
+      "update_time": "2026-12-09T00:14:22.978Z"
     },
     {
       "name": "self-description/sd-creation-wizard-api",
-      "pull_count": 24035,
+      "pull_count": 24063,
       "creation_time": "2024-03-22T10:21:43.881Z",
-      "update_time": "2026-12-08T00:18:51.617Z"
+      "update_time": "2026-12-09T00:18:53.351Z"
     },
     {
       "name": "train/tspa-ui/cache",
-      "pull_count": 5685,
+      "pull_count": 5691,
       "creation_time": "2024-05-23T08:47:31.224Z",
-      "update_time": "2026-12-08T00:18:51.610Z"
+      "update_time": "2026-12-09T00:18:53.354Z"
     },
     {
       "name": "train/dns-zone-manager-nsd/cache",
-      "pull_count": 26022,
+      "pull_count": 26052,
       "creation_time": "2024-03-19T06:45:21.013Z",
-      "update_time": "2026-12-08T00:19:01.638Z"
+      "update_time": "2026-12-09T00:19:03.362Z"
     },
     {
       "name": "train/dns-zone-manager-ui/cache",
-      "pull_count": 5254,
+      "pull_count": 5260,
       "creation_time": "2024-03-19T06:44:55.197Z",
-      "update_time": "2026-12-08T00:19:01.649Z"
+      "update_time": "2026-12-09T00:19:03.364Z"
     },
     {
       "name": "train/tspa-ui",
-      "pull_count": 22172,
+      "pull_count": 22182,
       "creation_time": "2024-02-15T16:15:29.564Z",
-      "update_time": "2026-12-08T00:17:41.480Z"
+      "update_time": "2026-12-09T00:17:43.262Z"
     },
     {
       "name": "train/tspa-service",
-      "pull_count": 13580,
+      "pull_count": 13584,
       "creation_time": "2024-01-08T17:15:16.410Z",
-      "update_time": "2026-12-08T00:14:20.975Z"
+      "update_time": "2026-12-09T00:14:12.960Z"
     },
     {
       "name": "train/bdd/python_with_podman",
-      "pull_count": 35521,
+      "pull_count": 35553,
       "creation_time": "2023-12-22T11:14:23.215Z",
-      "update_time": "2026-12-07T00:44:11.079Z"
+      "update_time": "2026-12-08T00:41:33.769Z"
     },
     {
       "name": "train/trusted-content-resolver-java-client",
-      "pull_count": 46615,
+      "pull_count": 46629,
       "creation_time": "2023-12-18T10:21:22.675Z",
-      "update_time": "2026-12-08T00:18:51.616Z"
+      "update_time": "2026-12-09T00:18:43.348Z"
     },
     {
       "name": "train/tcr-service",
@@ -441,57 +441,57 @@
     },
     {
       "name": "train/bdd",
-      "pull_count": 1925,
+      "pull_count": 1927,
       "creation_time": "2023-12-12T22:53:55.930Z",
-      "update_time": "2026-12-07T00:44:21.090Z"
+      "update_time": "2026-12-08T00:41:43.775Z"
     },
     {
       "name": "train/dns-zone-manager-nsd",
-      "pull_count": 30388,
+      "pull_count": 30396,
       "creation_time": "2023-12-11T14:01:43.559Z",
-      "update_time": "2026-12-08T00:18:51.611Z"
+      "update_time": "2026-12-09T00:18:53.355Z"
     },
     {
       "name": "tsa/crypto-provider-local-plugin",
-      "pull_count": 2754,
+      "pull_count": 2762,
       "creation_time": "2025-11-26T23:06:16.622Z",
-      "update_time": "2026-12-08T00:13:10.900Z"
+      "update_time": "2026-12-09T00:13:02.896Z"
     },
     {
       "name": "tsa/crypto-provider-hashicorp-vault-plugin",
-      "pull_count": 9843,
+      "pull_count": 9905,
       "creation_time": "2025-11-25T22:09:52.497Z",
-      "update_time": "2026-12-08T00:13:20.903Z"
+      "update_time": "2026-12-09T00:13:12.899Z"
     },
     {
       "name": "tsa/task",
-      "pull_count": 24836,
+      "pull_count": 24858,
       "creation_time": "2024-02-26T17:32:38.606Z",
-      "update_time": "2026-12-08T00:19:51.714Z"
+      "update_time": "2026-12-09T00:19:53.435Z"
     },
     {
       "name": "tsa/policy",
-      "pull_count": 31835,
+      "pull_count": 31934,
       "creation_time": "2024-02-26T17:13:21.678Z",
-      "update_time": "2026-12-08T00:19:51.712Z"
+      "update_time": "2026-12-09T00:19:53.441Z"
     },
     {
       "name": "tsa/infohub",
-      "pull_count": 33328,
+      "pull_count": 33352,
       "creation_time": "2024-02-26T16:11:05.642Z",
-      "update_time": "2026-12-08T00:19:51.715Z"
+      "update_time": "2026-12-09T00:19:53.436Z"
     },
     {
       "name": "tsa/cache",
-      "pull_count": 33539,
+      "pull_count": 33614,
       "creation_time": "2024-02-26T09:54:35.937Z",
-      "update_time": "2026-12-08T00:19:51.718Z"
+      "update_time": "2026-12-09T00:19:53.437Z"
     },
     {
       "name": "tsa/signer",
-      "pull_count": 84074,
+      "pull_count": 84259,
       "creation_time": "2024-02-06T17:28:17.010Z",
-      "update_time": "2026-12-08T00:19:51.719Z"
+      "update_time": "2026-12-09T00:19:53.442Z"
     }
   ]
 }
